@@ -1,0 +1,20 @@
+[project]
+name = "aoc"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "requests",
+    "nbformat",
+    "python-dotenv",
+    "tqdm",
+    "networkx",
+    "pandas",
+    "opencv-python",
+    "scikit-image",
+    "shapely",
+    "bs4",
+    "matplotlib",
+    "numpy"
+]
